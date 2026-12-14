@@ -15,7 +15,7 @@
     "sparql",
     "typescript"
   ],
-  "version": "1.13.0",
+  "version": "1.14.0",
   "private": false,
   "author": {
     "name": "Sebastian Faubel"
