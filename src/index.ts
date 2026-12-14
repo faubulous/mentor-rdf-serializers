@@ -15,3 +15,4 @@ export * from './token-formatter-base';
 export * from './token-formatter.interface';
 export * from './token-serializer';
 export * from './token-serializer.interface';
+export * from './manchester';
