@@ -120,4 +120,13 @@ describe('TrigFormatter', () => {
         // The blank line between '] .' and '# Second shape' must survive.
         expect(result.output).toMatch(/\] \.\n\n\s*# Second shape/);
     });
+
+    it('should start a graph block after a line comment on a new line', () => {
+        const input = '# This is a decimal.\n{<s> <p> 123.0 . }';
+
+        const result = formatter.formatFromText(input, { verifyRoundTrip: true });
+
+        expect(result.warnings).toBeUndefined();
+        expect(result.output).toBe('# This is a decimal.\n{\n  <s> <p> 123.0.\n}');
+    });
 });

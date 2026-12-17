@@ -159,7 +159,7 @@ export class TrigFormatter
                 this.addPart(ctx, ' ', le);
             }
         }
-        this.addPart(ctx, comment.image, le);
+        this.addComment(ctx, comment.image, le);
         ctx.needsNewline = true;
         ctx.needsSpace = false;
         ctx.lastWasComment = true;

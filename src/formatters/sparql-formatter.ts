@@ -748,7 +748,7 @@ export class SparqlFormatter
                 this.addPart(ctx, ' ', le);
             }
         }
-        this.addPart(ctx, comment.image, le);
+        this.addComment(ctx, comment.image, le);
         ctx.lastWasNewline = false;
         ctx.needsNewline = true;
         ctx.needsSpace = false;
@@ -796,7 +796,7 @@ export class SparqlFormatter
         } else if (ctx.needsSpace && ctx.parts.length > 0) {
             this.addPart(ctx, ' ', le);
         }
-        this.addPart(ctx, token.image, le);
+        this.addComment(ctx, token.image, le);
         ctx.lastWasNewline = false;
         ctx.needsNewline = true;
         ctx.needsSpace = false;

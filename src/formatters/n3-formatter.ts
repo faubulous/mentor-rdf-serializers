@@ -143,7 +143,7 @@ export class N3Formatter extends TokenFormatterBase<N3FormatterContext, N3Format
                 this.addPart(ctx, ' ', le);
             }
         }
-        this.addPart(ctx, comment.image, le);
+        this.addComment(ctx, comment.image, le);
         ctx.needsNewline = true;
         ctx.needsSpace = false;
         ctx.lastWasComment = true;

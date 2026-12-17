@@ -189,6 +189,43 @@ describe('TurtleFormatter', () => {
             // The blank line between '] .' and '# Section Two' must survive.
             expect(result.output).toMatch(/\] \.\n\n# Section Two/);
         });
+
+        it.each([
+            [
+                'a period',
+                '<http://a.example/s> <http://a.example/p> p:#comment\n.',
+                '<http://a.example/s> <http://a.example/p> p: #comment\n.',
+            ],
+            [
+                'a semicolon',
+                '@prefix : <http://ex/> .\n:a :b :c # note\n; :d :e .',
+                '@prefix : <http://ex/>.\n\n:a :b :c # note\n;\n  :d :e.',
+            ],
+            [
+                'a comma',
+                '@prefix : <http://ex/> .\n:a :b :c # note\n, :d .',
+                '@prefix : <http://ex/>.\n\n:a :b :c # note\n, :d.',
+            ],
+            [
+                'a prefix IRI',
+                '@prefix p: # note\n<http://ex/> .\np:a p:b p:c .',
+                '@prefix p: # note\n<http://ex/>.\n\np:a p:b p:c.',
+            ],
+        ])('should start %s after a line comment on a new line', (_token, input, expected) => {
+            const result = formatter.formatFromText(input, { verifyRoundTrip: true });
+
+            expect(result.warnings).toBeUndefined();
+            expect(result.output).toBe(expected);
+        });
+
+        it('should not put a space before punctuation that follows a line comment', () => {
+            const input = '@prefix : <http://ex/> .\n:a :b :c # note\n.';
+
+            const result = formatter.formatFromText(input, { verifyRoundTrip: true, spaceBeforePunctuation: true });
+
+            expect(result.warnings).toBeUndefined();
+            expect(result.output).toBe('@prefix : <http://ex/> .\n\n:a :b :c # note\n.');
+        });
     });
 
     describe('newlineAfterSubject', () => {
