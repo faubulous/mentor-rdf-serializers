@@ -1,9 +1,9 @@
 import { RdfSyntax } from '@faubulous/mentor-rdf-parsers';
 import { Quad, Term, Variable } from '@rdfjs/types';
-import { Rdf12Quad, TripleTerm, Formula, QuickVariable } from '../utilities/types';
-import { TurtleSerializer } from './turtle-serializer';
-import { SerializationResult } from '../serialization-result';
-import { SerializationOptions } from '../serialization-options';
+import { Rdf12Quad, TripleTerm, Formula, QuickVariable } from '../utilities/types.js';
+import { TurtleSerializer } from './turtle-serializer.js';
+import { SerializationResult } from '../serialization-result.js';
+import { SerializationOptions } from '../serialization-options.js';
 
 export type N3Term = Term | TripleTerm | Formula | QuickVariable;
 

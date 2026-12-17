@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { TriplateFrontmatterFormatter } from './triplate-frontmatter-formatter';
+import { TriplateFrontmatterFormatter } from './triplate-frontmatter-formatter.js';
 
 const fmt = new TriplateFrontmatterFormatter();
 const opts = { indent: '  ' };

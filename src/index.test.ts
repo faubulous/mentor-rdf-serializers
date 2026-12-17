@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import * as api from './index';
+import * as api from './index.js';
 
 describe('public API exports', () => {
     it('exposes key serializer and formatter classes', () => {

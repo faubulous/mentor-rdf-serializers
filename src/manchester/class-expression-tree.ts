@@ -1,5 +1,5 @@
 import type { Literal } from '@rdfjs/types';
-import type { ManchesterNamePosition } from './manchester-name-position';
+import type { ManchesterNamePosition } from './manchester-name-position.js';
 
 /**
  * A named entity in a class expression.

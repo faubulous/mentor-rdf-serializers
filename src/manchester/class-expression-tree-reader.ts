@@ -1,7 +1,7 @@
 import { MANCHESTER_FACETS, ManchesterVocabulary as V } from '@faubulous/mentor-rdf-parsers';
 import type { BlankNode, Literal, Quad, Quad_Object, Term } from '@rdfjs/types';
-import type { ExpressionNode, FacetsNode, LiteralNode, NameNode, OneOfNode, RestrictionNode } from './class-expression-tree';
-import type { ManchesterNamePosition } from './manchester-name-position';
+import type { ExpressionNode, FacetsNode, LiteralNode, NameNode, OneOfNode, RestrictionNode } from './class-expression-tree.js';
+import type { ManchesterNamePosition } from './manchester-name-position.js';
 
 /**
  * Looks up the statements about a blank node.

@@ -1,9 +1,9 @@
 import { IToken, RdfSyntax, RdfToken, NQuadsLexer } from '@faubulous/mentor-rdf-parsers';
-import { SerializationResult } from '../serialization-result';
-import { FormatterBase } from '../formatter-base';
-import { SerializationOptions } from '../serialization-options';
-import { mergeOptions } from '../quad-serializer-base';
-import { ITokenFormatter } from '../token-formatter.interface';
+import { SerializationResult } from '../serialization-result.js';
+import { FormatterBase } from '../formatter-base.js';
+import { SerializationOptions } from '../serialization-options.js';
+import { mergeOptions } from '../quad-serializer-base.js';
+import { ITokenFormatter } from '../token-formatter.interface.js';
 
 /**
  * N-Quads-specific formatting options.

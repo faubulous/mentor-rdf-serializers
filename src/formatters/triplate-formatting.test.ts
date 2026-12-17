@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { tokenizeTemplateForFormatting } from '@faubulous/mentor-rdf-parsers';
-import { TurtleFormatter } from './turtle-formatter';
-import { SparqlFormatter } from './sparql-formatter';
+import { TurtleFormatter } from './turtle-formatter.js';
+import { SparqlFormatter } from './sparql-formatter.js';
 
 // Template body formatting needs `tokenizeTemplateForFormatting` from mentor-rdf-parsers.
 // Skip these end-to-end cases when an older parsers (without it) is installed (e.g. CI

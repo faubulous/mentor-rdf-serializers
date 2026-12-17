@@ -1,7 +1,7 @@
 import { IToken, TokenType, RdfSyntax, RdfToken, SparqlLexer } from '@faubulous/mentor-rdf-parsers';
-import { TokenFormatterBase, BaseFormatterContext, BaseFormatterOptions } from '../token-formatter-base';
-import { SerializationResult } from '../serialization-result';
-import { ISparqlFormatter } from './sparql-formatter.interface';
+import { TokenFormatterBase, BaseFormatterContext, BaseFormatterOptions } from '../token-formatter-base.js';
+import { SerializationResult } from '../serialization-result.js';
+import { ISparqlFormatter } from './sparql-formatter.interface.js';
 
 /**
  * SPARQL-specific formatting options.

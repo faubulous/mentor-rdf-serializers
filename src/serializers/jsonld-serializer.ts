@@ -1,15 +1,15 @@
 import { RdfSyntax } from '@faubulous/mentor-rdf-parsers';
 import type { BlankNode, Literal, NamedNode, Quad, Term } from '@rdfjs/types';
-import { Rdf12Quad, Rdf12Term, TripleTerm } from '../utilities/types';
-import { RDF, XSD } from '../ontologies';
-import { SerializationResult } from '../serialization-result';
-import { SerializationOptions } from '../serialization-options';
-import { IQuadSerializer } from '../quad-serializer.interface';
-import { mergeOptions } from '../quad-serializer-base';
-import { findPrefix } from '../utilities/prefixes';
-import { groupQuadsByGraph, groupQuadsBySubject } from '../utilities/quads';
-import { parseLanguageTag } from '../utilities/terms';
-import { normalizeBlankNodeId } from '../utilities/blank-nodes';
+import { Rdf12Quad, Rdf12Term, TripleTerm } from '../utilities/types.js';
+import { RDF, XSD } from '../ontologies/index.js';
+import { SerializationResult } from '../serialization-result.js';
+import { SerializationOptions } from '../serialization-options.js';
+import { IQuadSerializer } from '../quad-serializer.interface.js';
+import { mergeOptions } from '../quad-serializer-base.js';
+import { findPrefix } from '../utilities/prefixes.js';
+import { groupQuadsByGraph, groupQuadsBySubject } from '../utilities/quads.js';
+import { parseLanguageTag } from '../utilities/terms.js';
+import { normalizeBlankNodeId } from '../utilities/blank-nodes.js';
 
 /**
  * JSON-LD specific options.

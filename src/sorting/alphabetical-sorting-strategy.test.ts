@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
-import { AlphabeticalSortingStrategy } from './alphabetical-sorting-strategy';
+import { RdfDataFactory } from '../data-factory.js';
+import { AlphabeticalSortingStrategy } from './alphabetical-sorting-strategy.js';
 
 const termValue = (term: unknown) => (term as { value: string }).value;
 

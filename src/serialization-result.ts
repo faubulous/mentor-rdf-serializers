@@ -1,4 +1,4 @@
-import { SourceMapEntry } from "./utilities/source-map-entry";
+import { SourceMapEntry } from "./utilities/source-map-entry.js";
 
 /**
  * Result of a serialization operation.

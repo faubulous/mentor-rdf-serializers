@@ -1,8 +1,8 @@
 import { IToken, TokenType, TokenMetadata } from '@faubulous/mentor-rdf-parsers';
 import { RdfToken } from '@faubulous/mentor-rdf-parsers';
-import { SerializationOptions } from './serialization-options';
-import { mergeOptions } from './quad-serializer-base';
-import { FormatterBase } from './formatter-base';
+import { SerializationOptions } from './serialization-options.js';
+import { mergeOptions } from './quad-serializer-base.js';
+import { FormatterBase } from './formatter-base.js';
 
 /**
  * Metadata attached to each token during the analysis pass. This captures 

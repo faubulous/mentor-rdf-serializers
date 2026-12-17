@@ -1,6 +1,6 @@
-import { SerializationResult } from "./serialization-result";
-import { IQuadSerializer } from "./quad-serializer.interface";
-import { TokenSerializerOptions } from "./token-serializer";
+import { SerializationResult } from "./serialization-result.js";
+import { IQuadSerializer } from "./quad-serializer.interface.js";
+import { TokenSerializerOptions } from "./token-serializer.js";
 
 /**
  * Interface for serializers that support token-based serialization.

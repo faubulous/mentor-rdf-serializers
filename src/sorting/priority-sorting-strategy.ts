@@ -1,8 +1,8 @@
 import type { Quad } from '@rdfjs/types';
-import type { Rdf12Quad } from '../utilities/types';
-import type { QuadSortingStrategy } from '../quad-sorting-strategy';
-import { getTermSortKey } from './term-sort-key';
-import { RDF } from '../ontologies/index';
+import type { Rdf12Quad } from '../utilities/types.js';
+import type { QuadSortingStrategy } from '../quad-sorting-strategy.js';
+import { getTermSortKey } from './term-sort-key.js';
+import { RDF } from '../ontologies/index.js';
 
 /**
  * Configuration for priority-based sorting strategy.

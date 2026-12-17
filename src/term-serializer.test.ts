@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { RdfDataFactory } from './data-factory';
+import { RdfDataFactory } from './data-factory.js';
 import { RdfSyntax } from '@faubulous/mentor-rdf-parsers';
-import { RDF, XSD } from './ontologies';
-import { TermSerializer, TermSerializerOptions } from './term-serializer';
+import { RDF, XSD } from './ontologies/index.js';
+import { TermSerializer, TermSerializerOptions } from './term-serializer.js';
 
 const EX = 'http://example.org/';
 const { namedNode, blankNode, literal } = RdfDataFactory;

@@ -1,4 +1,4 @@
-import { QuadSortingStrategy } from "./quad-sorting-strategy";
+import { QuadSortingStrategy } from "./quad-sorting-strategy.js";
 
 /**
  * Options for {@link StatementSerializer.serialize}.

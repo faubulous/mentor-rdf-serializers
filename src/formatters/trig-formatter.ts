@@ -1,8 +1,8 @@
 import { IToken, RdfSyntax, RdfToken, TrigLexer } from '@faubulous/mentor-rdf-parsers';
-import { TokenFormatterBase, BaseFormatterContext } from '../token-formatter-base';
-import { ITokenFormatter } from '../token-formatter.interface';
-import { SerializationResult } from '../serialization-result';
-import { TurtleFormatterOptions } from './turtle-formatter';
+import { TokenFormatterBase, BaseFormatterContext } from '../token-formatter-base.js';
+import { ITokenFormatter } from '../token-formatter.interface.js';
+import { SerializationResult } from '../serialization-result.js';
+import { TurtleFormatterOptions } from './turtle-formatter.js';
 
 // ============================================================================
 // Options & Context

@@ -1,8 +1,8 @@
 import { Quad } from "@rdfjs/types";
 import { RdfSyntax } from "@faubulous/mentor-rdf-parsers";
-import { Rdf12Quad } from "./utilities/types";
-import { SerializationOptions } from "./serialization-options";
-import { SerializationResult } from "./serialization-result";
+import { Rdf12Quad } from "./utilities/types.js";
+import { SerializationOptions } from "./serialization-options.js";
+import { SerializationResult } from "./serialization-result.js";
 
 /**
  * Common interface for all serializers that can serialize RDF quads to a string format.

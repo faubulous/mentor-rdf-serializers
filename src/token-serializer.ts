@@ -1,8 +1,8 @@
 import { IToken, RdfToken } from '@faubulous/mentor-rdf-parsers';
-import { SerializationResult } from './serialization-result';
-import { SerializationOptions } from './serialization-options';
-import { SourceMapEntry } from './utilities/source-map-entry';
-import { mergeOptions } from './quad-serializer-base';
+import { SerializationResult } from './serialization-result.js';
+import { SerializationOptions } from './serialization-options.js';
+import { SourceMapEntry } from './utilities/source-map-entry.js';
+import { mergeOptions } from './quad-serializer-base.js';
 
 /**
  * Serializes RDF content directly from parser tokens, preserving source information.

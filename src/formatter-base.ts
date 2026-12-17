@@ -1,9 +1,9 @@
 import { ILexer, IToken, RdfSyntax } from '@faubulous/mentor-rdf-parsers';
-import { FormattingGuard } from './formatting-guard';
-import { SerializationOptions } from './serialization-options';
-import { SerializationResult } from './serialization-result';
-import { TokenSerializerOptions } from './token-serializer';
-import { formatTemplate } from './triplate-template-format';
+import { FormattingGuard } from './formatting-guard.js';
+import { SerializationOptions } from './serialization-options.js';
+import { SerializationResult } from './serialization-result.js';
+import { TokenSerializerOptions } from './token-serializer.js';
+import { formatTemplate } from './triplate-template-format.js';
 
 /**
  * Base class of all formatters. Formats a document from its text: templates, lexing and the

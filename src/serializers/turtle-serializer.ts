@@ -1,12 +1,12 @@
 import type { BlankNode, NamedNode, Quad } from '@rdfjs/types';
-import { RdfDataFactory } from '../data-factory';
+import { RdfDataFactory } from '../data-factory.js';
 import { RdfSyntax } from "@faubulous/mentor-rdf-parsers";
-import { RDF } from '../ontologies';
-import { Rdf12Quad, TripleTerm } from '../utilities/types';
-import { QuadSerializerBase } from '../quad-serializer-base';
-import { SerializationResult } from '../serialization-result';
-import { SerializationOptions } from '../serialization-options';
-import { hasAnnotations, hasReifier, groupQuadsBySubjectPredicate } from '../utilities/quads';
+import { RDF } from '../ontologies/index.js';
+import { Rdf12Quad, TripleTerm } from '../utilities/types.js';
+import { QuadSerializerBase } from '../quad-serializer-base.js';
+import { SerializationResult } from '../serialization-result.js';
+import { SerializationOptions } from '../serialization-options.js';
+import { hasAnnotations, hasReifier, groupQuadsBySubjectPredicate } from '../utilities/quads.js';
 
 /**
  * Predicate grouping keys of the RDF list vocabulary, as produced by `termToString` of `rdf-string`.

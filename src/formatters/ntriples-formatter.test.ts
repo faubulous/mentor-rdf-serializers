@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { NTriplesFormatter } from './ntriples-formatter';
+import { NTriplesFormatter } from './ntriples-formatter.js';
 
 describe('NTriplesFormatter', () => {
     const formatter = new NTriplesFormatter();

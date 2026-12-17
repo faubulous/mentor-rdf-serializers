@@ -1,4 +1,4 @@
-import type { ManchesterNamePosition } from './manchester-name-position';
+import type { ManchesterNamePosition } from './manchester-name-position.js';
 
 /**
  * Options of a serializer of class expressions in the Manchester syntax.

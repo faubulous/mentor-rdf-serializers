@@ -8,8 +8,8 @@ import {
 } from '@faubulous/mentor-rdf-parsers';
 import type { BlankNode, Quad } from '@rdfjs/types';
 import { DataFactory } from 'rdf-data-factory';
-import { ManchesterClassExpressionSerializer } from './class-expression-serializer';
-import type { StatementLookup } from './class-expression-tree-reader';
+import { ManchesterClassExpressionSerializer } from './class-expression-serializer.js';
+import type { StatementLookup } from './class-expression-tree-reader.js';
 
 const factory = new DataFactory();
 

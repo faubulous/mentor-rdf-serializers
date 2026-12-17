@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { escapeIri, escapeString, escapeLocalName, isValidLocalName } from './escaping';
+import { escapeIri, escapeString, escapeLocalName, isValidLocalName } from './escaping.js';
 
 describe('escapeIri', () => {
     it('should not escape normal characters', () => {

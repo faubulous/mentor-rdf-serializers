@@ -1,5 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { resetBlankNodeCounter, generateBlankNodeId, normalizeBlankNodeId } from './blank-nodes';
+import { resetBlankNodeCounter, generateBlankNodeId, normalizeBlankNodeId } from './blank-nodes.js';
 
 describe('generateBlankNodeId', () => {
     beforeEach(() => {

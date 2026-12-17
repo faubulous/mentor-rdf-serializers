@@ -1,6 +1,6 @@
 import type { Literal, Term } from '@rdfjs/types';
 import type { Rdf12Term, TripleTerm } from '../utilities/types.js';
-import { normalizeBlankNodeId } from '../utilities/blank-nodes';
+import { normalizeBlankNodeId } from '../utilities/blank-nodes.js';
 
 /**
  * The key the sorting strategies order terms by: `<iri>`, `_:label`, `"value"@language^^datatype`.
