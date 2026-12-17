@@ -16,8 +16,8 @@ class TestFormatter extends TokenFormatterBase<BaseFormatterContext, BaseFormatt
         };
     }
 
-    protected createContext(_opts: Required<BaseFormatterOptions>): BaseFormatterContext {
-        return this.createBaseContext();
+    protected createContext(opts: Required<BaseFormatterOptions>): BaseFormatterContext {
+        return { ...this.createBaseContext(), opts };
     }
 
     protected formatTokens(tokens: IToken[]): SerializationResult {
@@ -25,7 +25,7 @@ class TestFormatter extends TokenFormatterBase<BaseFormatterContext, BaseFormatt
     }
 
     public makeContext(): BaseFormatterContext {
-        return this.createBaseContext();
+        return this.createContext(this.getOptions());
     }
 
     public push(ctx: BaseFormatterContext, type: 'curly' | 'bracket' | 'paren', isInline: boolean, isMultiLine: boolean): void {
@@ -46,6 +46,10 @@ class TestFormatter extends TokenFormatterBase<BaseFormatterContext, BaseFormatt
 
     public part(ctx: BaseFormatterContext, text: string, lineEnd: string): void {
         this.addPart(ctx, text, lineEnd);
+    }
+
+    public comment(ctx: BaseFormatterContext, text: string, lineEnd: string): void {
+        this.addComment(ctx, text, lineEnd);
     }
 
     public indent(level: number, ind: string): string {
@@ -208,6 +212,46 @@ describe('TokenFormatterBase', () => {
             f.part(ctx, 'ef', '\n');
 
             expect(ctx.currentLineLength).toBe(6);
+        });
+    });
+
+    // ========================================================================
+    // addComment
+    // ========================================================================
+
+    describe('addComment', () => {
+        it('starts the text after a line comment on a new line at the current indentation', () => {
+            const context = f.makeContext();
+            context.indentLevel = 1;
+            context.needsNewline = true;
+
+            f.part(context, 'ex:o', '\n');
+            f.comment(context, '# note', '\n');
+            f.part(context, '.', '\n');
+
+            expect(context.parts.join('')).toBe('ex:o# note\n  .');
+            expect(context.currentLineLength).toBe(3);
+            expect(context.needsNewline).toBe(false);
+        });
+
+        it('drops whitespace that would only trail a line comment', () => {
+            const context = f.makeContext();
+
+            f.comment(context, '# note', '\n');
+            f.part(context, ' ', '\n');
+            f.part(context, '.', '\n');
+
+            expect(context.parts.join('')).toBe('# note\n.');
+        });
+
+        it('adds no line break when the text after a line comment starts a new line itself', () => {
+            const context = f.makeContext();
+
+            f.comment(context, '# note', '\n');
+            f.part(context, '\n\nex:s', '\n');
+            f.part(context, ' ex:p', '\n');
+
+            expect(context.parts.join('')).toBe('# note\n\nex:s ex:p');
         });
     });
 

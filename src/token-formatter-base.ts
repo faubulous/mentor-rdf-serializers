@@ -71,6 +71,11 @@ export interface Scope {
  */
 export interface BaseFormatterContext {
     /**
+     * The formatting options.
+     */
+    opts: Required<BaseFormatterOptions>;
+
+    /**
      * Accumulated output parts.
      */
     parts: string[];
@@ -129,6 +134,11 @@ export interface BaseFormatterContext {
      * Indicates whether the last emitted part was a comment (for spacing decisions).
      */
     lastWasComment: boolean;
+
+    /**
+     * Whether the current output line ends in a line comment, so that the next text must start a new line.
+     */
+    lineEndsWithComment: boolean;
 
     /**
      * Whether we are inside a prefix/base declaration.
@@ -325,13 +335,56 @@ export abstract class TokenFormatterBase<
     }
 
     /**
-     * Append text to the output and track line length.
+     * Append text to the output and track line length. Text never continues a line that ends in a line comment:
+     * it starts a new line at the current indentation instead, and whitespace that would only trail the comment
+     * is dropped.
      * @param context The formatting context.
      * @param text The text to append.
      * @param lineEnd The line ending string.
      * @param forceNewline Whether to force a newline.
      */
     protected addPart(context: TContext, text: string, lineEnd: string, forceNewline = false): void {
+        if (context.lineEndsWithComment && !text.startsWith(lineEnd)) {
+            const isWhitespace = text.trim() === '';
+
+            if (isWhitespace && !text.includes(lineEnd)) {
+                return;
+            }
+
+            if (!isWhitespace) {
+                // This is the newline the comment asked for, so the next token does not need another one.
+                this._appendPart(context, lineEnd + this.getIndent(context.indentLevel, context.opts.indent), lineEnd, true);
+
+                context.needsNewline = false;
+            }
+        }
+
+        context.lineEndsWithComment = false;
+
+        this._appendPart(context, text, lineEnd, forceNewline);
+    }
+
+    /**
+     * Append a line comment to the output. The comment runs to the end of its line, so the text after it starts
+     * a new line.
+     * @param context The formatting context.
+     * @param comment The comment text, including its `#`.
+     * @param lineEnd The line ending string.
+     */
+    protected addComment(context: TContext, comment: string, lineEnd: string): void {
+        this.addPart(context, comment, lineEnd);
+
+        context.lineEndsWithComment = true;
+    }
+
+    /**
+     * Append text to the output as it is and track line length.
+     * @param context The formatting context.
+     * @param text The text to append.
+     * @param lineEnd The line ending string.
+     * @param forceNewline Whether to force a newline.
+     */
+    private _appendPart(context: TContext, text: string, lineEnd: string, forceNewline: boolean): void {
         context.parts.push(text);
 
         if (forceNewline || text === lineEnd || text.includes(lineEnd)) {
@@ -592,12 +645,12 @@ export abstract class TokenFormatterBase<
     }
 
     /**
-     * Returns a base context with all shared fields initialised. Subclasses call 
-     * this and spread into their own context literal.
-     * 
-     * @returns A base context with all shared fields initialised.
+     * Returns a base context with all shared fields initialised. Subclasses call
+     * this and spread into their own context literal, adding their options.
+     *
+     * @returns A base context with all shared fields but the options initialised.
      */
-    protected createBaseContext(): Omit<BaseFormatterContext, never> {
+    protected createBaseContext(): Omit<BaseFormatterContext, 'opts'> {
         return {
             parts: [],
             indentLevel: 0,
@@ -611,6 +664,7 @@ export abstract class TokenFormatterBase<
             lastNonWsToken: null,
             lastWasNewline: false,
             lastWasComment: false,
+            lineEndsWithComment: false,
             inPrefix: false,
             triplePosition: 0,
             lastSubject: null,

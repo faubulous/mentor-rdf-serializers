@@ -191,7 +191,7 @@ export class TurtleFormatter
             }
         }
 
-        this.addPart(ctx, comment.image, le);
+        this.addComment(ctx, comment.image, le);
         ctx.needsNewline = true;
         ctx.needsSpace = false;
         ctx.lastWasComment = true;

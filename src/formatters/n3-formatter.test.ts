@@ -119,4 +119,13 @@ describe('N3Formatter', () => {
         // The blank line between '] .' and '# Section Two' must survive.
         expect(result.output).toMatch(/\] \.\n\n# Section Two/);
     });
+
+    it('should start a formula after a line comment on a new line', () => {
+        const input = '# note\n{ <a> <b> <c>} <p> <o>.';
+
+        const result = formatter.formatFromText(input, { verifyRoundTrip: true });
+
+        expect(result.warnings).toBeUndefined();
+        expect(result.output).toMatch(/^# note\n\{/);
+    });
 });
