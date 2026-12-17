@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
-import { NQuadsSerializer } from './nquads-serializer';
-import type { TripleTerm } from '../utilities/types';
+import { RdfDataFactory } from '../data-factory.js';
+import { NQuadsSerializer } from './nquads-serializer.js';
+import type { TripleTerm } from '../utilities/types.js';
 
 describe('NQuadsSerializer', () => {
     const serializer = new NQuadsSerializer();

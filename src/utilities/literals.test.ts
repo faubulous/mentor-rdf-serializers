@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { needsLongString, isInteger, isDecimal, isDouble } from './literals';
+import { needsLongString, isInteger, isDecimal, isDouble } from './literals.js';
 
 describe('needsLongString', () => {
     it('should return false for a plain string', () => {

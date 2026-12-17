@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
-import { hasAnnotations, hasReifier, groupQuadsBySubject, groupQuadsBySubjectPredicate, groupQuadsByGraph } from './quads';
-import type { Rdf12Quad } from './types';
+import { RdfDataFactory } from '../data-factory.js';
+import { hasAnnotations, hasReifier, groupQuadsBySubject, groupQuadsBySubjectPredicate, groupQuadsByGraph } from './quads.js';
+import type { Rdf12Quad } from './types.js';
 
 const s1 = RdfDataFactory.namedNode('http://example.org/s1');
 const s2 = RdfDataFactory.namedNode('http://example.org/s2');

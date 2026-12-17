@@ -1,7 +1,7 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
+import { RdfDataFactory } from '../data-factory.js';
 import { TurtleLexer, TurtleParser, TurtleReader } from '@faubulous/mentor-rdf-parsers';
-import { TurtleSerializer } from './turtle-serializer';
+import { TurtleSerializer } from './turtle-serializer.js';
 
 describe('TurtleSerializer', () => {
     let serializer: TurtleSerializer;

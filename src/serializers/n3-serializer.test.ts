@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
-import { N3Serializer } from './n3-serializer';
-import type { Formula, QuickVariable } from '../utilities/types';
+import { RdfDataFactory } from '../data-factory.js';
+import { N3Serializer } from './n3-serializer.js';
+import type { Formula, QuickVariable } from '../utilities/types.js';
 
 describe('N3Serializer', () => {
     const serializer = new N3Serializer();

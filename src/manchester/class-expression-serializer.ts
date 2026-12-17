@@ -1,15 +1,15 @@
 import { ManchesterLexer, ManchesterToken, ManchesterVocabulary as V } from '@faubulous/mentor-rdf-parsers';
 import type { Quad_Object } from '@rdfjs/types';
-import { escapeIri, escapeLocalName, escapeString } from '../utilities/escaping';
-import { isDecimal, isInteger } from '../utilities/literals';
-import { findPrefix } from '../utilities/prefixes';
-import { formatLanguageTag } from '../utilities/terms';
-import type { ClassExpressionSerialization } from './class-expression-serialization';
-import type { ClassExpressionSerializerOptions } from './class-expression-serializer-options';
-import { ClassExpressionTreeReader, type StatementLookup } from './class-expression-tree-reader';
-import type { ExpressionNode, FacetsNode, LiteralNode, NameNode, OneOfNode, RestrictionNode } from './class-expression-tree';
-import type { ManchesterNamePosition } from './manchester-name-position';
-import { ManchesterTextWriter } from './manchester-text-writer';
+import { escapeIri, escapeLocalName, escapeString } from '../utilities/escaping.js';
+import { isDecimal, isInteger } from '../utilities/literals.js';
+import { findPrefix } from '../utilities/prefixes.js';
+import { formatLanguageTag } from '../utilities/terms.js';
+import type { ClassExpressionSerialization } from './class-expression-serialization.js';
+import type { ClassExpressionSerializerOptions } from './class-expression-serializer-options.js';
+import { ClassExpressionTreeReader, type StatementLookup } from './class-expression-tree-reader.js';
+import type { ExpressionNode, FacetsNode, LiteralNode, NameNode, OneOfNode, RestrictionNode } from './class-expression-tree.js';
+import type { ManchesterNamePosition } from './manchester-name-position.js';
+import { ManchesterTextWriter } from './manchester-text-writer.js';
 
 /**
  * How tightly each kind of expression binds: a union least, then an intersection, then a

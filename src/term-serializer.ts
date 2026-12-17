@@ -1,11 +1,11 @@
 import { RdfSyntax } from '@faubulous/mentor-rdf-parsers';
 import { BlankNode, Literal, NamedNode, Term } from '@rdfjs/types';
-import { RDF, XSD } from './ontologies';
-import { normalizeBlankNodeId } from './utilities/blank-nodes';
-import { escapeIri, escapeLocalName, escapeString } from './utilities/escaping';
-import { isDecimal, isDouble, isInteger, needsLongString } from './utilities/literals';
-import { findPrefix } from './utilities/prefixes';
-import { formatLanguageTag } from './utilities/terms';
+import { RDF, XSD } from './ontologies/index.js';
+import { normalizeBlankNodeId } from './utilities/blank-nodes.js';
+import { escapeIri, escapeLocalName, escapeString } from './utilities/escaping.js';
+import { isDecimal, isDouble, isInteger, needsLongString } from './utilities/literals.js';
+import { findPrefix } from './utilities/prefixes.js';
+import { formatLanguageTag } from './utilities/terms.js';
 
 /**
  * What a syntax allows a term serializer to abbreviate.

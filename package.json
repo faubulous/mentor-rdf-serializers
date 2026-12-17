@@ -50,8 +50,9 @@
     "bench:baseline": "node scripts/run-bench-baseline.mjs",
     "bench:watch": "vitest bench",
     "build": "tsc",
+    "check:import": "node --input-type=module -e \"await import('@faubulous/mentor-rdf-serializers')\"",
     "check:pack": "npm pack --dry-run",
-    "ci:quality": "npm run typecheck && npm test && npm run build && npm run check:pack",
+    "ci:quality": "npm run typecheck && npm test && npm run build && npm run check:import && npm run check:pack",
     "prepublishOnly": "npm run build"
   },
   "dependencies": {

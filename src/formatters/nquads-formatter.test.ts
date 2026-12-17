@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { NQuadsFormatter } from './nquads-formatter';
+import { NQuadsFormatter } from './nquads-formatter.js';
 
 describe('NQuadsFormatter', () => {
     const formatter = new NQuadsFormatter();

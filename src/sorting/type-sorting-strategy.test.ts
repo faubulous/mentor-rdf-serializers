@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
-import { TypeSortingStrategy } from './type-sorting-strategy';
+import { RdfDataFactory } from '../data-factory.js';
+import { TypeSortingStrategy } from './type-sorting-strategy.js';
 
 const termValue = (term: unknown) => (term as { value: string }).value;
 const RDF_TYPE = 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type';

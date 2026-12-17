@@ -1,10 +1,10 @@
 import { RdfSyntax } from "@faubulous/mentor-rdf-parsers";
 import { BlankNode, Literal, NamedNode, Quad, Term, Variable } from '@rdfjs/types';
-import { Rdf12Quad, Rdf12Term, TripleTerm } from './utilities/types';
-import { IQuadSerializer } from './quad-serializer.interface';
-import { SerializationResult } from './serialization-result';
-import { SerializationOptions, DEFAULT_OPTIONS } from './serialization-options';
-import { TermSerializer, TermSerializerSettings } from './term-serializer';
+import { Rdf12Quad, Rdf12Term, TripleTerm } from './utilities/types.js';
+import { IQuadSerializer } from './quad-serializer.interface.js';
+import { SerializationResult } from './serialization-result.js';
+import { SerializationOptions, DEFAULT_OPTIONS } from './serialization-options.js';
+import { TermSerializer, TermSerializerSettings } from './term-serializer.js';
 
 /**
  * Abstract base class for RDF serializers. Provides common functionality 

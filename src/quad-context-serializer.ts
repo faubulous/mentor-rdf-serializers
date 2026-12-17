@@ -1,10 +1,10 @@
 import { Quad } from '@rdfjs/types';
 import { QuadContext, IToken } from '@faubulous/mentor-rdf-parsers';
 import { termToString } from 'rdf-string';
-import { IQuadSerializer } from './quad-serializer.interface';
-import { SerializationOptions, SortingOption } from './serialization-options';
-import { QuadContextSerializerOptions } from './quad-context-serializer-options';
-import { QuadSorter } from './quad-sorter';
+import { IQuadSerializer } from './quad-serializer.interface.js';
+import { SerializationOptions, SortingOption } from './serialization-options.js';
+import { QuadContextSerializerOptions } from './quad-context-serializer-options.js';
+import { QuadSorter } from './quad-sorter.js';
 
 /**
  * Serializes {@link QuadContext | statement contexts} to a complete

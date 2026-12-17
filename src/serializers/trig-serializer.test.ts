@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
-import { TrigSerializer } from './trig-serializer';
-import type { Rdf12Quad } from '../utilities/types';
+import { RdfDataFactory } from '../data-factory.js';
+import { TrigSerializer } from './trig-serializer.js';
+import type { Rdf12Quad } from '../utilities/types.js';
 
 describe('TrigSerializer', () => {
     const serializer = new TrigSerializer();

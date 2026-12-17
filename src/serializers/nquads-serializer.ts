@@ -1,9 +1,9 @@
 import { RdfSyntax } from '@faubulous/mentor-rdf-parsers';
 import { Quad } from '@rdfjs/types';
-import { Rdf12Quad } from '../utilities/types';
-import { QuadSerializerBase } from '../quad-serializer-base';
-import { SerializationResult } from '../serialization-result';
-import { SerializationOptions } from '../serialization-options';
+import { Rdf12Quad } from '../utilities/types.js';
+import { QuadSerializerBase } from '../quad-serializer-base.js';
+import { SerializationResult } from '../serialization-result.js';
+import { SerializationOptions } from '../serialization-options.js';
 
 /**
  * Serializer for N-Quads format (RDF 1.2 compatible).

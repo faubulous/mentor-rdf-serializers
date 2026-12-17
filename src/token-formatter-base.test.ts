@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { IToken, TokenType, RdfSyntax, RdfToken, TurtleLexer } from '@faubulous/mentor-rdf-parsers';
-import { TokenFormatterBase, type BaseFormatterContext, type BaseFormatterOptions } from './token-formatter-base';
-import type { SerializationResult } from './serialization-result';
+import { TokenFormatterBase, type BaseFormatterContext, type BaseFormatterOptions } from './token-formatter-base.js';
+import type { SerializationResult } from './serialization-result.js';
 
 // Minimal concrete subclass that exposes protected methods for unit testing.
 class TestFormatter extends TokenFormatterBase<BaseFormatterContext, BaseFormatterOptions> {

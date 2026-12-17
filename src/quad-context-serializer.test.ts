@@ -1,10 +1,10 @@
 import { describe, it, expect } from 'vitest';
-import { RdfDataFactory } from './data-factory';
+import { RdfDataFactory } from './data-factory.js';
 import { TurtleLexer, TurtleParser, TurtleReader } from '@faubulous/mentor-rdf-parsers';
-import { QuadContextSerializer } from './quad-context-serializer';
-import { TurtleSerializer } from './serializers/turtle-serializer';
-import { AlphabeticalSortingStrategy } from './sorting/alphabetical-sorting-strategy';
-import { getLanguageTagSpellings } from './utilities/terms';
+import { QuadContextSerializer } from './quad-context-serializer.js';
+import { TurtleSerializer } from './serializers/turtle-serializer.js';
+import { AlphabeticalSortingStrategy } from './sorting/alphabetical-sorting-strategy.js';
+import { getLanguageTagSpellings } from './utilities/terms.js';
 
 const PREFIX = [
     '@prefix ex: <http://example.org/> .',

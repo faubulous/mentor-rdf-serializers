@@ -1,7 +1,7 @@
 import { ILexer, IToken, tokenizeTemplateForFormatting, tokenizeWithTriplate } from '@faubulous/mentor-rdf-parsers';
-import { SerializationResult } from './serialization-result';
-import { FormattingGuard } from './formatting-guard';
-import { TriplateFrontmatterFormatter } from './formatters/triplate-frontmatter-formatter';
+import { SerializationResult } from './serialization-result.js';
+import { FormattingGuard } from './formatting-guard.js';
+import { TriplateFrontmatterFormatter } from './formatters/triplate-frontmatter-formatter.js';
 
 const frontmatterFormatter = new TriplateFrontmatterFormatter();
 

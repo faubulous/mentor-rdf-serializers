@@ -19,7 +19,7 @@ import {
     TurtleReader,
 } from '@faubulous/mentor-rdf-parsers';
 import { termToString } from 'rdf-string';
-import { SerializationResult } from './serialization-result';
+import { SerializationResult } from './serialization-result.js';
 
 /**
  * The tokens of a document as a lexer returns them.

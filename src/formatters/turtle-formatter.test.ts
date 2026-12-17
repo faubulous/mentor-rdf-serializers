@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { TurtleFormatter } from '../formatters/turtle-formatter';
+import { TurtleFormatter } from '../formatters/turtle-formatter.js';
 
 describe('TurtleFormatter', () => {
     const formatter = new TurtleFormatter();

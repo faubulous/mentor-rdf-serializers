@@ -1,7 +1,7 @@
 import type { Term } from '@rdfjs/types';
 import type { IToken } from '@faubulous/mentor-rdf-parsers';
 import type { Rdf12Term, TripleTerm, Reifier } from './types.js';
-import { getTermSortKey } from '../sorting/term-sort-key';
+import { getTermSortKey } from '../sorting/term-sort-key.js';
 
 /**
  * Checks if a term is an RDF 1.2 Triple Term.

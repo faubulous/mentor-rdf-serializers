@@ -1,8 +1,8 @@
 import { describe, it, expect } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
+import { RdfDataFactory } from '../data-factory.js';
 import { TurtleLexer } from '@faubulous/mentor-rdf-parsers';
-import { isTripleTerm, isReifier, termToString, parseLanguageTag, formatLanguageTag, getLanguageTagSpellings } from './terms';
-import type { TripleTerm, Reifier } from './types';
+import { isTripleTerm, isReifier, termToString, parseLanguageTag, formatLanguageTag, getLanguageTagSpellings } from './terms.js';
+import type { TripleTerm, Reifier } from './types.js';
 
 describe('isTripleTerm', () => {
     it('should return true for a triple term', () => {

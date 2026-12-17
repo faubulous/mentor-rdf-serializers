@@ -1,7 +1,7 @@
 import { describe, it, expect, vi } from 'vitest';
 import { RdfSyntax, SparqlLexer, TurtleLexer } from '@faubulous/mentor-rdf-parsers';
-import { FormattingGuard } from './formatting-guard';
-import { N3Formatter, NQuadsFormatter, NTriplesFormatter, SparqlFormatter, TrigFormatter, TurtleFormatter } from './formatters';
+import { FormattingGuard } from './formatting-guard.js';
+import { N3Formatter, NQuadsFormatter, NTriplesFormatter, SparqlFormatter, TrigFormatter, TurtleFormatter } from './formatters/index.js';
 
 describe('FormattingGuard', () => {
     const turtleLexer = new TurtleLexer();

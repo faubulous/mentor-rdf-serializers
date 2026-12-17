@@ -49,6 +49,9 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Import the build in Node.js
+        run: npm run check:import
+
       - name: Verify package contents
         run: npm pack --dry-run
 

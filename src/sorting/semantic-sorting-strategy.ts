@@ -1,7 +1,7 @@
 import type { Quad } from '@rdfjs/types';
-import type { Rdf12Quad } from '../utilities/types';
-import { QuadSortingStrategy } from '../quad-sorting-strategy';
-import { getTermSortKey } from './term-sort-key';
+import type { Rdf12Quad } from '../utilities/types.js';
+import { QuadSortingStrategy } from '../quad-sorting-strategy.js';
+import { getTermSortKey } from './term-sort-key.js';
 
 export interface SemanticSortingStrategyConfig {
     /**

@@ -1,7 +1,7 @@
 import { IToken, RdfSyntax, RdfToken, TurtleLexer } from '@faubulous/mentor-rdf-parsers';
-import { ITokenFormatter } from '../token-formatter.interface';
-import { TokenFormatterBase, BaseFormatterContext, BaseFormatterOptions } from '../token-formatter-base';
-import { SerializationResult } from '../serialization-result';
+import { ITokenFormatter } from '../token-formatter.interface.js';
+import { TokenFormatterBase, BaseFormatterContext, BaseFormatterOptions } from '../token-formatter-base.js';
+import { SerializationResult } from '../serialization-result.js';
 
 /**
  * Turtle-specific formatting options.

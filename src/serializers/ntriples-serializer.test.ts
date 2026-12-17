@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
-import { NTriplesSerializer } from './ntriples-serializer';
+import { RdfDataFactory } from '../data-factory.js';
+import { NTriplesSerializer } from './ntriples-serializer.js';
 
 describe('NTriplesSerializer', () => {
     let serializer: NTriplesSerializer;

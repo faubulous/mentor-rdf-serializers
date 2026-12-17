@@ -1,5 +1,5 @@
 import type { ManchesterSyntaxToken } from '@faubulous/mentor-rdf-parsers';
-import type { ClassExpressionSerialization } from './class-expression-serialization';
+import type { ClassExpressionSerialization } from './class-expression-serialization.js';
 
 /**
  * Writes a Manchester text token by token, recording the range and kind of each token.

@@ -1,4 +1,4 @@
-import { QuadSortingStrategy, QuadComparator } from "./quad-sorting-strategy";
+import { QuadSortingStrategy, QuadComparator } from "./quad-sorting-strategy.js";
 
 /**
  * Configuration options for serializers.

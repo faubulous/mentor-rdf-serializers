@@ -1,7 +1,7 @@
 import type { Quad } from '@rdfjs/types';
-import type { QuadComparator, QuadSortingStrategy } from './quad-sorting-strategy';
-import { AlphabeticalSortingStrategy } from './sorting/alphabetical-sorting-strategy';
-import { Rdf12Quad } from './utilities/types';
+import type { QuadComparator, QuadSortingStrategy } from './quad-sorting-strategy.js';
+import { AlphabeticalSortingStrategy } from './sorting/alphabetical-sorting-strategy.js';
+import { Rdf12Quad } from './utilities/types.js';
 
 /**
  * Applies sorting strategies to arrays of quads.

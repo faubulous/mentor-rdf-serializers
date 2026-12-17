@@ -1,10 +1,10 @@
-import { RdfDataFactory } from './data-factory';
+import { RdfDataFactory } from './data-factory.js';
 import { describe, test } from 'vitest';
 import { IToken, QuadContext } from '@faubulous/mentor-rdf-parsers';
-import { QuadContextSerializer } from './quad-context-serializer';
-import { TurtleSerializer } from './serializers/turtle-serializer';
-import { AlphabeticalSortingStrategy } from './sorting/alphabetical-sorting-strategy';
-import { _RDF } from './ontologies';
+import { QuadContextSerializer } from './quad-context-serializer.js';
+import { TurtleSerializer } from './serializers/turtle-serializer.js';
+import { AlphabeticalSortingStrategy } from './sorting/alphabetical-sorting-strategy.js';
+import { _RDF } from './ontologies/index.js';
 
 const prefixes = {
   ex: 'http://example.org/',

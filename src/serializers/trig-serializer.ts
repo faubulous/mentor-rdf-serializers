@@ -1,10 +1,10 @@
 import { RdfSyntax} from '@faubulous/mentor-rdf-parsers';
 import { Quad } from '@rdfjs/types';
-import { Rdf12Quad } from '../utilities/types';
-import { TurtleSerializer } from './turtle-serializer';
-import { SerializationResult } from '../serialization-result';
-import { SerializationOptions } from '../serialization-options';
-import { groupQuadsByGraph, groupQuadsBySubjectPredicate, hasAnnotations } from '../utilities/quads';
+import { Rdf12Quad } from '../utilities/types.js';
+import { TurtleSerializer } from './turtle-serializer.js';
+import { SerializationResult } from '../serialization-result.js';
+import { SerializationOptions } from '../serialization-options.js';
+import { groupQuadsByGraph, groupQuadsBySubjectPredicate, hasAnnotations } from '../utilities/quads.js';
 
 /**
  * Serializer for TriG format (RDF 1.2 compatible).

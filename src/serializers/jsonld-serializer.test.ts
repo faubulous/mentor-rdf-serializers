@@ -1,6 +1,6 @@
 import { describe, it, expect, beforeEach } from 'vitest';
-import { RdfDataFactory } from '../data-factory';
-import { JsonLdSerializer } from './jsonld-serializer';
+import { RdfDataFactory } from '../data-factory.js';
+import { JsonLdSerializer } from './jsonld-serializer.js';
 
 describe('JsonLdSerializer', () => {
     let serializer: JsonLdSerializer;
